@@ -1,0 +1,7 @@
+raw-*.json
+data.json
+story.json
+/claude-code-wrapped-*.html
+/wrapped*.html
+__pycache__/
+.DS_Store
