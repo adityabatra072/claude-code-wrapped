@@ -28,7 +28,7 @@ open claude-code-wrapped-2026.html
 
 You need Python 3.8 or newer. No packages to install.
 
-<p align="center"><img src="assets/cards.png" alt="Eight cards from a Wrapped: intro, tokens, streak, peak hour, top model, quiz, club, summary"></p>
+<p align="center"><img src="assets/cards.png" alt="Eight cards from a Wrapped: intro, tokens, peak hour, top model, quiz, how you talk to Claude, API price, summary"></p>
 
 ## The cards
 
